@@ -13,6 +13,9 @@ packages:
   - 'packages/*'
 
 overrides:
+  # CVE-2026-140097: vite dev server code injection, fixed in 8.3.7. Forces
+  # @angular/build's pinned vite@8.3.5 (and everything else) onto a fixed 8.x.
+  vite: '^8.4.4'
   '@tanstack/vue-pacer-devtools': 'workspace:*'
   '@tanstack/svelte-pacer-devtools': 'workspace:*'
   '@tanstack/angular-pacer-devtools': 'workspace:*'
