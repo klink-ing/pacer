@@ -1,7 +1,7 @@
 import { Store } from '@tanstack/store'
 import { AsyncRetryer } from './async-retryer'
-import { parseFunctionOrValue } from './utils'
 import { emitChange, pacerEventClient } from './event-client'
+import { parseFunctionOrValue } from './utils'
 import type { AsyncRetryerOptions } from './async-retryer'
 import type { AnyAsyncFunction, OptionalKeys } from './types'
 
@@ -29,7 +29,7 @@ export interface AsyncDebouncerState<TFn extends AnyAsyncFunction> {
   /**
    * The result from the most recent successful function execution
    */
-  lastResult: ReturnType<TFn> | undefined
+  lastResult: Awaited<ReturnType<TFn>> | undefined
   /**
    * Number of times maybeExecute has been called (for reduction calculations)
    */
@@ -111,7 +111,7 @@ export interface AsyncDebouncerOptions<TFn extends AnyAsyncFunction> {
    * Optional callback to call when the debounced function is executed
    */
   onSuccess?: (
-    result: ReturnType<TFn>,
+    result: Awaited<ReturnType<TFn>>,
     args: Parameters<TFn>,
     debouncer: AsyncDebouncer<TFn>,
   ) => void
@@ -232,7 +232,7 @@ export class AsyncDebouncer<TFn extends AnyAsyncFunction> {
   #timeoutId: ReturnType<typeof setTimeout> | null = null
   #maxWaitTimeoutId: ReturnType<typeof setTimeout> | null = null
   #resolvePreviousPromise:
-    | ((value?: ReturnType<TFn> | undefined) => void)
+    | ((value?: Awaited<ReturnType<TFn>> | undefined) => void)
     | null = null
 
   constructor(
@@ -332,7 +332,7 @@ export class AsyncDebouncer<TFn extends AnyAsyncFunction> {
    */
   maybeExecute = async (
     ...args: Parameters<TFn>
-  ): Promise<ReturnType<TFn> | undefined> => {
+  ): Promise<Awaited<ReturnType<TFn>> | undefined> => {
     if (!this.#getEnabled()) return undefined
     this.#cancelPendingExecution()
     this.#setState({
@@ -375,48 +375,50 @@ export class AsyncDebouncer<TFn extends AnyAsyncFunction> {
       this.#setState({ isPending: true })
     }
 
-    return new Promise((resolve, reject) => {
-      this.#resolvePreviousPromise = resolve
-      // this.#rejectPreviousPromise = reject
-      this.#timeoutId = setTimeout(async () => {
-        this.#clearMaxWaitTimeout() // Clear maxWait timer since wait completed first
+    return new Promise<Awaited<ReturnType<TFn>> | undefined>(
+      (resolve, reject) => {
+        this.#resolvePreviousPromise = resolve
+        // this.#rejectPreviousPromise = reject
+        this.#timeoutId = setTimeout(async () => {
+          this.#clearMaxWaitTimeout() // Clear maxWait timer since wait completed first
 
-        // Execute trailing if enabled
-        if (this.options.trailing && this.store.state.lastArgs) {
-          try {
-            await this.#execute(...this.store.state.lastArgs)
-          } catch (error) {
-            reject(error)
+          // Execute trailing if enabled
+          if (this.options.trailing && this.store.state.lastArgs) {
+            try {
+              await this.#execute(...this.store.state.lastArgs)
+            } catch (error) {
+              reject(error)
+            }
           }
-        }
 
-        // Reset state and resolve
-        this.#setState({ canLeadingExecute: true })
-        this.#resolvePreviousPromise = null
-        resolve(this.store.state.lastResult)
-      }, this.#getWait())
-    })
+          // Reset state and resolve
+          this.#setState({ canLeadingExecute: true })
+          this.#resolvePreviousPromise = null
+          resolve(this.store.state.lastResult)
+        }, this.#getWait())
+      },
+    )
   }
 
   #execute = async (
     ...args: Parameters<TFn>
-  ): Promise<ReturnType<TFn> | undefined> => {
+  ): Promise<Awaited<ReturnType<TFn>> | undefined> => {
     if (!this.#getEnabled()) return undefined
     const currentMaybeExecuteCount = this.store.state.maybeExecuteCount + 1
 
     try {
       this.#setState({ isExecuting: true })
-      const currentAsyncRetryer = new AsyncRetryer(this.fn, {
-        ...this.options.asyncRetryerOptions,
-        key: `${this.key}-retryer-${currentMaybeExecuteCount}`,
-      })
+      const currentAsyncRetryer = new AsyncRetryer(
+        this.fn,
+        this.options.asyncRetryerOptions,
+      )
       this.asyncRetryers.set(currentMaybeExecuteCount, currentAsyncRetryer)
       const result = await currentAsyncRetryer.execute(...args) // EXECUTE!
       this.#setState({
         lastResult: result,
         successCount: this.store.state.successCount + 1,
       })
-      this.options.onSuccess?.(result as ReturnType<TFn>, args, this)
+      this.options.onSuccess?.(result as Awaited<ReturnType<TFn>>, args, this)
     } catch (error) {
       this.#setState({
         errorCount: this.store.state.errorCount + 1,
@@ -441,7 +443,7 @@ export class AsyncDebouncer<TFn extends AnyAsyncFunction> {
   /**
    * Processes the current pending execution immediately
    */
-  flush = async (): Promise<ReturnType<TFn> | undefined> => {
+  flush = async (): Promise<Awaited<ReturnType<TFn>> | undefined> => {
     if (this.store.state.isPending && this.store.state.lastArgs) {
       const { lastArgs } = this.store.state
       this.#cancelPendingExecution()

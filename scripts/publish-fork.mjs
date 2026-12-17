@@ -34,9 +34,9 @@
 //   - @klinking org exists on npmjs.com
 //   - `npm whoami` shows your username
 
+import { execSync } from 'node:child_process'
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs'
 import { join, resolve, dirname, basename } from 'node:path'
-import { execSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))

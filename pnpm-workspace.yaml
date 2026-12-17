@@ -1,12 +1,30 @@
 cleanupUnusedCatalogs: true
 linkWorkspacePackages: true
 preferWorkspacePackages: true
+blockExoticSubdeps: true
+trustPolicy: 'no-downgrade'
+trustPolicyExclude:
+  - chokidar@4.0.3 # Ember build tooling; same pinned exception as Hotkeys.
+  - semver@6.3.1
+  - semver@5.7.2 # Legacy Ember tooling; same pinned exception as Hotkeys.
 
 packages:
   - 'examples/**/*'
   - 'packages/*'
 
 overrides:
+  # CVE-2026-140097: vite dev server code injection, fixed in 8.3.7. Forces
+  # @angular/build's pinned vite@8.3.5 (and everything else) onto a fixed 8.x.
+  vite: '^8.4.4'
+  '@tanstack/vue-pacer-devtools': 'workspace:*'
+  '@tanstack/svelte-pacer-devtools': 'workspace:*'
+  '@tanstack/angular-pacer-devtools': 'workspace:*'
+  '@tanstack/octane-pacer': 'workspace:*'
+  '@tanstack/ember-pacer': 'workspace:*'
+  '@tanstack/lit-pacer': 'workspace:*'
+  '@tanstack/alpine-pacer': 'workspace:*'
+  '@tanstack/vue-pacer': 'workspace:*'
+  '@tanstack/svelte-pacer': 'workspace:*'
   '@tanstack/angular-pacer': 'workspace:*'
   '@tanstack/pacer': 'workspace:*'
   '@tanstack/pacer-devtools': 'workspace:*'
@@ -19,6 +37,7 @@ overrides:
   '@tanstack/solid-pacer-devtools': 'workspace:*'
 
 allowBuilds:
+  vue-demi: true
   # root dependency
   nx: true
   unrs-resolver: false # not directly required for build
@@ -29,3 +48,4 @@ allowBuilds:
   lmdb: false # optional dep of @angular/build
   msgpackr-extract: false # optional dep of @angular/build
 
+minimumReleaseAge: 1440
