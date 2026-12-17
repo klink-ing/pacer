@@ -13,7 +13,7 @@ function createThrottler<TFn, TSelected>(
 ): SvelteThrottler<TFn, TSelected>;
 ```
 
-Defined in: [packages/svelte-pacer/src/throttler/createThrottler.ts:83](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/throttler/createThrottler.ts#L83)
+Defined in: [packages/svelte-pacer/src/throttler/createThrottler.ts:83](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/throttler/createThrottler.ts#L83)
 
 Creates and retains the Throttler for its Svelte owner.
 

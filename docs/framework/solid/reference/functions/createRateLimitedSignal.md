@@ -13,7 +13,7 @@ function createRateLimitedSignal<TValue, TSelected>(
 ): [Accessor<TValue>, Setter<TValue>, SolidRateLimiter<Setter<TValue>, TSelected>];
 ```
 
-Defined in: [rate-limiter/createRateLimitedSignal.ts:97](https://github.com/TanStack/pacer/blob/main/packages/solid-pacer/src/rate-limiter/createRateLimitedSignal.ts#L97)
+Defined in: [rate-limiter/createRateLimitedSignal.ts:97](https://github.com/klink-ing/pacer/blob/main/packages/solid-pacer/src/rate-limiter/createRateLimitedSignal.ts#L97)
 
 A Solid hook that creates a rate-limited state value that enforces a hard limit on state updates within a time window.
 This hook combines Solid's createSignal with rate limiting functionality to provide controlled state updates.

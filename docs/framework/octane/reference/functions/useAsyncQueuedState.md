@@ -13,7 +13,7 @@ function useAsyncQueuedState<TValue, TSelected>(
 ): [TValue[], OctaneAsyncQueuer<TValue, TSelected>];
 ```
 
-Defined in: [async-queuer/useAsyncQueuedState.ts:38](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/async-queuer/useAsyncQueuedState.ts#L38)
+Defined in: [async-queuer/useAsyncQueuedState.ts:38](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/async-queuer/useAsyncQueuedState.ts#L38)
 
 Exposes pending queue items together with the queue that processes them.
 

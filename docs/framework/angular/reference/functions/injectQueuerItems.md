@@ -11,7 +11,7 @@ title: injectQueuerItems
 function injectQueuerItems<TValue>(fn, options?): AngularQueuerItems<TValue>;
 ```
 
-Defined in: [packages/angular-pacer/src/queuer/injectQueuerItems.ts:48](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuerItems.ts#L48)
+Defined in: [packages/angular-pacer/src/queuer/injectQueuerItems.ts:48](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuerItems.ts#L48)
 
 Creates a readonly Angular signal of pending queue items.
 
@@ -71,7 +71,7 @@ function injectQueuerItems<TValue, TSelected>(
 ): AngularQueuerItems<TValue, TSelected>;
 ```
 
-Defined in: [packages/angular-pacer/src/queuer/injectQueuerItems.ts:56](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuerItems.ts#L56)
+Defined in: [packages/angular-pacer/src/queuer/injectQueuerItems.ts:56](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuerItems.ts#L56)
 
 Creates the items signal with selected state on its attached queuer.
 

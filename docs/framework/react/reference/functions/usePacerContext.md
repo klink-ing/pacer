@@ -9,7 +9,7 @@ title: usePacerContext
 function usePacerContext(): PacerContextValue | null;
 ```
 
-Defined in: [provider/PacerProvider.tsx:66](https://github.com/TanStack/pacer/blob/main/packages/react-pacer/src/provider/PacerProvider.tsx#L66)
+Defined in: [provider/PacerProvider.tsx:66](https://github.com/klink-ing/pacer/blob/main/packages/react-pacer/src/provider/PacerProvider.tsx#L66)
 
 ## Returns
 

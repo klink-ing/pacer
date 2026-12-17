@@ -14,7 +14,7 @@ function createThrottler<TFn, TSelected>(
 ): LitThrottler<TFn, TSelected>;
 ```
 
-Defined in: [throttler/createThrottler.ts:87](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/throttler/createThrottler.ts#L87)
+Defined in: [throttler/createThrottler.ts:87](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/throttler/createThrottler.ts#L87)
 
 Creates and retains the Throttler for its Lit owner.
 

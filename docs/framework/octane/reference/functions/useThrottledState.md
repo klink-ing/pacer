@@ -13,7 +13,7 @@ function useThrottledState<TValue, TSelected>(
 ): [TValue, SetValue<TValue>, OctaneThrottler<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [throttler/useThrottledState.ts:39](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/throttler/useThrottledState.ts#L39)
+Defined in: [throttler/useThrottledState.ts:39](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/throttler/useThrottledState.ts#L39)
 
 Creates throttled state with a scheduled setter.
 

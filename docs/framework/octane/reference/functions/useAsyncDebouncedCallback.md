@@ -9,7 +9,7 @@ title: useAsyncDebouncedCallback
 function useAsyncDebouncedCallback<TFn>(fn, options): (...args) => Promise<Awaited<ReturnType<TFn>> | undefined>;
 ```
 
-Defined in: [async-debouncer/useAsyncDebouncedCallback.ts:37](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/async-debouncer/useAsyncDebouncedCallback.ts#L37)
+Defined in: [async-debouncer/useAsyncDebouncedCallback.ts:37](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/async-debouncer/useAsyncDebouncedCallback.ts#L37)
 
 Returns a stable debounced callback owned by the Octane lifecycle.
 

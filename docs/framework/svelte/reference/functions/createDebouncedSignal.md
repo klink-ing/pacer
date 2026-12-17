@@ -13,7 +13,7 @@ function createDebouncedSignal<TValue, TSelected>(
 ): [CellValue<TValue>, SetValue<TValue>, SvelteDebouncer<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [packages/svelte-pacer/src/debouncer/createDebouncedSignal.ts:38](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/debouncer/createDebouncedSignal.ts#L38)
+Defined in: [packages/svelte-pacer/src/debouncer/createDebouncedSignal.ts:38](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/debouncer/createDebouncedSignal.ts#L38)
 
 Creates debounced state with a scheduled setter.
 

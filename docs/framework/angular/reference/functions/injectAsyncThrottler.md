@@ -11,7 +11,7 @@ title: injectAsyncThrottler
 function injectAsyncThrottler<TFn>(fn, options): AngularAsyncThrottler<TFn>;
 ```
 
-Defined in: [packages/angular-pacer/src/async-throttler/injectAsyncThrottler.ts:103](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/async-throttler/injectAsyncThrottler.ts#L103)
+Defined in: [packages/angular-pacer/src/async-throttler/injectAsyncThrottler.ts:103](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/async-throttler/injectAsyncThrottler.ts#L103)
 
 Creates and manages an Angular AsyncThrottler in the current injection context.
 
@@ -79,7 +79,7 @@ function injectAsyncThrottler<TFn, TSelected>(
 ): AngularAsyncThrottler<TFn, TSelected>;
 ```
 
-Defined in: [packages/angular-pacer/src/async-throttler/injectAsyncThrottler.ts:114](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/async-throttler/injectAsyncThrottler.ts#L114)
+Defined in: [packages/angular-pacer/src/async-throttler/injectAsyncThrottler.ts:114](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/async-throttler/injectAsyncThrottler.ts#L114)
 
 Creates an Angular AsyncThrottler with a reactive selector result.
 

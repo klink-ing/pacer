@@ -13,7 +13,7 @@ function useBatcher<TValue, TSelected>(
 ): OctaneBatcher<TValue, TSelected>;
 ```
 
-Defined in: [batcher/useBatcher.ts:84](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/batcher/useBatcher.ts#L84)
+Defined in: [batcher/useBatcher.ts:84](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/batcher/useBatcher.ts#L84)
 
 Creates and retains the Batcher for its Octane owner.
 

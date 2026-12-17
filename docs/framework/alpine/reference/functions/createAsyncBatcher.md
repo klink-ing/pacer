@@ -14,7 +14,7 @@ function createAsyncBatcher<TValue, TSelected>(
 ): AlpineAsyncBatcher<TValue, TSelected>;
 ```
 
-Defined in: [async-batcher/createAsyncBatcher.ts:97](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/async-batcher/createAsyncBatcher.ts#L97)
+Defined in: [async-batcher/createAsyncBatcher.ts:97](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/async-batcher/createAsyncBatcher.ts#L97)
 
 Creates and retains the AsyncBatcher for its Alpine owner.
 

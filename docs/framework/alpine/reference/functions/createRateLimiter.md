@@ -14,7 +14,7 @@ function createRateLimiter<TFn, TSelected>(
 ): AlpineRateLimiter<TFn, TSelected>;
 ```
 
-Defined in: [rate-limiter/createRateLimiter.ts:87](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/rate-limiter/createRateLimiter.ts#L87)
+Defined in: [rate-limiter/createRateLimiter.ts:87](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/rate-limiter/createRateLimiter.ts#L87)
 
 Creates and retains the RateLimiter for its Alpine owner.
 

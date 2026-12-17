@@ -14,7 +14,7 @@ function createQueuer<TValue, TSelected>(
 ): AlpineQueuer<TValue, TSelected>;
 ```
 
-Defined in: [queuer/createQueuer.ts:87](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/queuer/createQueuer.ts#L87)
+Defined in: [queuer/createQueuer.ts:87](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/queuer/createQueuer.ts#L87)
 
 Creates and retains the Queuer for its Alpine owner.
 

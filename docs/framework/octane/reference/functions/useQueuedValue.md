@@ -13,7 +13,7 @@ function useQueuedValue<TValue, TSelected>(
 ): [TValue, OctaneQueuer<TValue, TSelected>];
 ```
 
-Defined in: [queuer/useQueuedValue.ts:37](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/queuer/useQueuedValue.ts#L37)
+Defined in: [queuer/useQueuedValue.ts:37](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/queuer/useQueuedValue.ts#L37)
 
 Derives a queued value from its current source.
 

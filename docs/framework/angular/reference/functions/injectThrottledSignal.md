@@ -11,7 +11,7 @@ title: injectThrottledSignal
 function injectThrottledSignal<TValue>(initialValue, options): AngularThrottlerSignal<TValue>;
 ```
 
-Defined in: [packages/angular-pacer/src/throttler/injectThrottledSignal.ts:53](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/throttler/injectThrottledSignal.ts#L53)
+Defined in: [packages/angular-pacer/src/throttler/injectThrottledSignal.ts:53](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/throttler/injectThrottledSignal.ts#L53)
 
 Creates an Angular throttled editable signal.
 
@@ -67,7 +67,7 @@ function injectThrottledSignal<TValue, TSelected>(
 ): AngularThrottlerSignal<TValue, TSelected>;
 ```
 
-Defined in: [packages/angular-pacer/src/throttler/injectThrottledSignal.ts:63](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/throttler/injectThrottledSignal.ts#L63)
+Defined in: [packages/angular-pacer/src/throttler/injectThrottledSignal.ts:63](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/throttler/injectThrottledSignal.ts#L63)
 
 Creates the value signal with selected state on its attached utility ref.
 

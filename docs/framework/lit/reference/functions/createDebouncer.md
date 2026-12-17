@@ -14,7 +14,7 @@ function createDebouncer<TFn, TSelected>(
 ): LitDebouncer<TFn, TSelected>;
 ```
 
-Defined in: [debouncer/createDebouncer.ts:86](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/debouncer/createDebouncer.ts#L86)
+Defined in: [debouncer/createDebouncer.ts:86](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/debouncer/createDebouncer.ts#L86)
 
 Creates and retains the Debouncer for its Lit owner.
 

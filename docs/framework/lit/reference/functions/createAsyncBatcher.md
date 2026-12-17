@@ -14,7 +14,7 @@ function createAsyncBatcher<TValue, TSelected>(
 ): LitAsyncBatcher<TValue, TSelected>;
 ```
 
-Defined in: [async-batcher/createAsyncBatcher.ts:99](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/async-batcher/createAsyncBatcher.ts#L99)
+Defined in: [async-batcher/createAsyncBatcher.ts:99](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/async-batcher/createAsyncBatcher.ts#L99)
 
 Creates and retains the AsyncBatcher for its Lit owner.
 

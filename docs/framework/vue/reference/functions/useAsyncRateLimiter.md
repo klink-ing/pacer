@@ -13,7 +13,7 @@ function useAsyncRateLimiter<TFn, TSelected>(
 ): VueAsyncRateLimiter<TFn, TSelected>;
 ```
 
-Defined in: [async-rate-limiter/useAsyncRateLimiter.ts:93](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/async-rate-limiter/useAsyncRateLimiter.ts#L93)
+Defined in: [async-rate-limiter/useAsyncRateLimiter.ts:93](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/async-rate-limiter/useAsyncRateLimiter.ts#L93)
 
 Creates and retains the AsyncRateLimiter for its Vue owner.
 

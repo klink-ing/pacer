@@ -14,7 +14,7 @@ function createRateLimitedValue<TValue, TSelected>(
 ): [CellValue<TValue>, AlpineRateLimiter<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [rate-limiter/createRateLimitedValue.ts:40](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/rate-limiter/createRateLimitedValue.ts#L40)
+Defined in: [rate-limiter/createRateLimitedValue.ts:40](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/rate-limiter/createRateLimitedValue.ts#L40)
 
 Derives a rate-limited value from its current source.
 

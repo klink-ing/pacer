@@ -13,7 +13,7 @@ function createAsyncBatcher<TValue, TSelected>(
 ): SvelteAsyncBatcher<TValue, TSelected>;
 ```
 
-Defined in: [packages/svelte-pacer/src/async-batcher/createAsyncBatcher.ts:95](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/async-batcher/createAsyncBatcher.ts#L95)
+Defined in: [packages/svelte-pacer/src/async-batcher/createAsyncBatcher.ts:95](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/async-batcher/createAsyncBatcher.ts#L95)
 
 Creates and retains the AsyncBatcher for its Svelte owner.
 

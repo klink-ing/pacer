@@ -13,7 +13,7 @@ function useDebouncedValue<TValue, TSelected>(
 ): [TValue, ReactDebouncer<Dispatch<SetStateAction<TValue>>, TSelected>];
 ```
 
-Defined in: [debouncer/useDebouncedValue.ts:87](https://github.com/TanStack/pacer/blob/main/packages/react-pacer/src/debouncer/useDebouncedValue.ts#L87)
+Defined in: [debouncer/useDebouncedValue.ts:87](https://github.com/klink-ing/pacer/blob/main/packages/react-pacer/src/debouncer/useDebouncedValue.ts#L87)
 
 A React hook that creates a debounced value that updates only after a specified delay.
 Unlike useDebouncedState, this hook automatically tracks changes to the input value

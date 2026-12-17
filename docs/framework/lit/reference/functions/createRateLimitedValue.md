@@ -14,7 +14,7 @@ function createRateLimitedValue<TValue, TSelected>(
 ): [CellValue<TValue>, LitRateLimiter<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [rate-limiter/createRateLimitedValue.ts:37](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/rate-limiter/createRateLimitedValue.ts#L37)
+Defined in: [rate-limiter/createRateLimitedValue.ts:37](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/rate-limiter/createRateLimitedValue.ts#L37)
 
 Derives a rate-limited value from its current source.
 

@@ -13,7 +13,7 @@ function useAsyncQueuer<TValue, TSelected>(
 ): OctaneAsyncQueuer<TValue, TSelected>;
 ```
 
-Defined in: [async-queuer/useAsyncQueuer.ts:103](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/async-queuer/useAsyncQueuer.ts#L103)
+Defined in: [async-queuer/useAsyncQueuer.ts:103](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/async-queuer/useAsyncQueuer.ts#L103)
 
 Creates and retains the AsyncQueuer for its Octane owner.
 

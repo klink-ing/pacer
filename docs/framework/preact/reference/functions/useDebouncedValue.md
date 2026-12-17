@@ -13,7 +13,7 @@ function useDebouncedValue<TValue, TSelected>(
 ): [TValue, PreactDebouncer<Dispatch<StateUpdater<TValue>>, TSelected>];
 ```
 
-Defined in: [debouncer/useDebouncedValue.ts:88](https://github.com/TanStack/pacer/blob/main/packages/preact-pacer/src/debouncer/useDebouncedValue.ts#L88)
+Defined in: [debouncer/useDebouncedValue.ts:88](https://github.com/klink-ing/pacer/blob/main/packages/preact-pacer/src/debouncer/useDebouncedValue.ts#L88)
 
 A Preact hook that creates a debounced value that updates only after a specified delay.
 Unlike useDebouncedState, this hook automatically tracks changes to the input value

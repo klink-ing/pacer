@@ -14,7 +14,7 @@ function createAsyncQueuer<TValue, TSelected>(
 ): AlpineAsyncQueuer<TValue, TSelected>;
 ```
 
-Defined in: [async-queuer/createAsyncQueuer.ts:102](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/async-queuer/createAsyncQueuer.ts#L102)
+Defined in: [async-queuer/createAsyncQueuer.ts:102](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/async-queuer/createAsyncQueuer.ts#L102)
 
 Creates and retains the AsyncQueuer for its Alpine owner.
 

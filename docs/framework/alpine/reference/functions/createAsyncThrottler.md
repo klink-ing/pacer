@@ -14,7 +14,7 @@ function createAsyncThrottler<TFn, TSelected>(
 ): AlpineAsyncThrottler<TFn, TSelected>;
 ```
 
-Defined in: [async-throttler/createAsyncThrottler.ts:95](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/async-throttler/createAsyncThrottler.ts#L95)
+Defined in: [async-throttler/createAsyncThrottler.ts:95](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/async-throttler/createAsyncThrottler.ts#L95)
 
 Creates and retains the AsyncThrottler for its Alpine owner.
 

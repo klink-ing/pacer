@@ -14,7 +14,7 @@ function createRateLimiter<TFn, TSelected>(
 ): LitRateLimiter<TFn, TSelected>;
 ```
 
-Defined in: [rate-limiter/createRateLimiter.ts:86](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/rate-limiter/createRateLimiter.ts#L86)
+Defined in: [rate-limiter/createRateLimiter.ts:86](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/rate-limiter/createRateLimiter.ts#L86)
 
 Creates and retains the RateLimiter for its Lit owner.
 

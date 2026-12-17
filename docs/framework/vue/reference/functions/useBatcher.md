@@ -13,7 +13,7 @@ function useBatcher<TValue, TSelected>(
 ): VueBatcher<TValue, TSelected>;
 ```
 
-Defined in: [batcher/useBatcher.ts:80](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/batcher/useBatcher.ts#L80)
+Defined in: [batcher/useBatcher.ts:80](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/batcher/useBatcher.ts#L80)
 
 Creates and retains the Batcher for its Vue owner.
 

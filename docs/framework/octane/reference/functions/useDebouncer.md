@@ -13,7 +13,7 @@ function useDebouncer<TFn, TSelected>(
 ): OctaneDebouncer<TFn, TSelected>;
 ```
 
-Defined in: [debouncer/useDebouncer.ts:85](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/debouncer/useDebouncer.ts#L85)
+Defined in: [debouncer/useDebouncer.ts:85](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/debouncer/useDebouncer.ts#L85)
 
 Creates and retains the Debouncer for its Octane owner.
 

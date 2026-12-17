@@ -13,7 +13,7 @@ function createRateLimiter<TFn, TSelected>(
 ): SvelteRateLimiter<TFn, TSelected>;
 ```
 
-Defined in: [packages/svelte-pacer/src/rate-limiter/createRateLimiter.ts:85](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/rate-limiter/createRateLimiter.ts#L85)
+Defined in: [packages/svelte-pacer/src/rate-limiter/createRateLimiter.ts:85](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/rate-limiter/createRateLimiter.ts#L85)
 
 Creates and retains the RateLimiter for its Svelte owner.
 

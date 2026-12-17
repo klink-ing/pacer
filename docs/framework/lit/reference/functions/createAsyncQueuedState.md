@@ -14,7 +14,7 @@ function createAsyncQueuedState<TValue, TSelected>(
 ): [() => TValue[], LitAsyncQueuer<TValue, TSelected>];
 ```
 
-Defined in: [async-queuer/createAsyncQueuedState.ts:35](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/async-queuer/createAsyncQueuedState.ts#L35)
+Defined in: [async-queuer/createAsyncQueuedState.ts:35](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/async-queuer/createAsyncQueuedState.ts#L35)
 
 Exposes pending queue items together with the queue that processes them.
 

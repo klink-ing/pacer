@@ -9,7 +9,7 @@ title: providePacerOptions
 function providePacerOptions(options): void;
 ```
 
-Defined in: [provider/PacerProvider.ts:50](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/provider/PacerProvider.ts#L50)
+Defined in: [provider/PacerProvider.ts:50](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/provider/PacerProvider.ts#L50)
 
 Provides defaults from setup without a wrapper component.
 

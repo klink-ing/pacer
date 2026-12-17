@@ -13,7 +13,7 @@ function createThrottledValue<TValue, TSelected>(
 ): [Accessor<TValue>, SolidThrottler<Setter<TValue>, TSelected>];
 ```
 
-Defined in: [throttler/createThrottledValue.ts:65](https://github.com/TanStack/pacer/blob/main/packages/solid-pacer/src/throttler/createThrottledValue.ts#L65)
+Defined in: [throttler/createThrottledValue.ts:65](https://github.com/klink-ing/pacer/blob/main/packages/solid-pacer/src/throttler/createThrottledValue.ts#L65)
 
 A high-level Solid hook that creates a throttled version of a value that updates at most once within a specified time window.
 This hook uses Solid's createSignal internally to manage the throttled state.

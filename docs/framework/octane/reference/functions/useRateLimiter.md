@@ -13,7 +13,7 @@ function useRateLimiter<TFn, TSelected>(
 ): OctaneRateLimiter<TFn, TSelected>;
 ```
 
-Defined in: [rate-limiter/useRateLimiter.ts:88](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/rate-limiter/useRateLimiter.ts#L88)
+Defined in: [rate-limiter/useRateLimiter.ts:88](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/rate-limiter/useRateLimiter.ts#L88)
 
 Creates and retains the RateLimiter for its Octane owner.
 

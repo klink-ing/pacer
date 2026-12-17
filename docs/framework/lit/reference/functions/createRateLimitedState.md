@@ -14,7 +14,7 @@ function createRateLimitedState<TValue, TSelected>(
 ): [CellValue<TValue>, SetValue<TValue>, LitRateLimiter<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [rate-limiter/createRateLimitedState.ts:39](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/rate-limiter/createRateLimitedState.ts#L39)
+Defined in: [rate-limiter/createRateLimitedState.ts:39](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/rate-limiter/createRateLimitedState.ts#L39)
 
 Creates rate-limited state with a scheduled setter.
 

@@ -11,7 +11,7 @@ title: injectDebouncer
 function injectDebouncer<TFn>(fn, options): AngularDebouncer<TFn>;
 ```
 
-Defined in: [packages/angular-pacer/src/debouncer/injectDebouncer.ts:101](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/debouncer/injectDebouncer.ts#L101)
+Defined in: [packages/angular-pacer/src/debouncer/injectDebouncer.ts:101](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/debouncer/injectDebouncer.ts#L101)
 
 Creates and manages an Angular Debouncer in the current injection context.
 
@@ -79,7 +79,7 @@ function injectDebouncer<TFn, TSelected>(
 ): AngularDebouncer<TFn, TSelected>;
 ```
 
-Defined in: [packages/angular-pacer/src/debouncer/injectDebouncer.ts:112](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/debouncer/injectDebouncer.ts#L112)
+Defined in: [packages/angular-pacer/src/debouncer/injectDebouncer.ts:112](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/debouncer/injectDebouncer.ts#L112)
 
 Creates an Angular Debouncer with a reactive selector result.
 

@@ -14,7 +14,7 @@ function createAsyncThrottler<TFn, TSelected>(
 ): LitAsyncThrottler<TFn, TSelected>;
 ```
 
-Defined in: [async-throttler/createAsyncThrottler.ts:97](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/async-throttler/createAsyncThrottler.ts#L97)
+Defined in: [async-throttler/createAsyncThrottler.ts:97](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/async-throttler/createAsyncThrottler.ts#L97)
 
 Creates and retains the AsyncThrottler for its Lit owner.
 

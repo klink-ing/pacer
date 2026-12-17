@@ -13,7 +13,7 @@ function createThrottledSignal<TValue, TSelected>(
 ): [CellValue<TValue>, SetValue<TValue>, SvelteThrottler<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [packages/svelte-pacer/src/throttler/createThrottledSignal.ts:38](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/throttler/createThrottledSignal.ts#L38)
+Defined in: [packages/svelte-pacer/src/throttler/createThrottledSignal.ts:38](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/throttler/createThrottledSignal.ts#L38)
 
 Creates throttled state with a scheduled setter.
 

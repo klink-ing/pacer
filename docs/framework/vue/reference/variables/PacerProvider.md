@@ -34,6 +34,6 @@ const PacerProvider: DefineComponent<ExtractPropTypes<{
 }, any>;
 ```
 
-Defined in: [provider/PacerProvider.ts:36](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/provider/PacerProvider.ts#L36)
+Defined in: [provider/PacerProvider.ts:36](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/provider/PacerProvider.ts#L36)
 
 Provides reactive defaults to descendant components. Local options take precedence.

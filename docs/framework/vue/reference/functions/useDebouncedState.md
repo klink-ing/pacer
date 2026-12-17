@@ -13,7 +13,7 @@ function useDebouncedState<TValue, TSelected>(
 ): [Readonly<ShallowRef<TValue>>, SetValue<TValue>, VueDebouncer<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [debouncer/useDebouncedState.ts:38](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/debouncer/useDebouncedState.ts#L38)
+Defined in: [debouncer/useDebouncedState.ts:38](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/debouncer/useDebouncedState.ts#L38)
 
 Creates debounced state with a scheduled setter.
 

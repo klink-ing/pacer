@@ -13,7 +13,7 @@ function useRateLimitedValue<TValue, TSelected>(
 ): [TValue, OctaneRateLimiter<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [rate-limiter/useRateLimitedValue.ts:40](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/rate-limiter/useRateLimitedValue.ts#L40)
+Defined in: [rate-limiter/useRateLimitedValue.ts:40](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/rate-limiter/useRateLimitedValue.ts#L40)
 
 Derives a rate-limited value from its current source.
 

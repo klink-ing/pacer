@@ -9,7 +9,7 @@ title: useDefaultPacerOptions
 function useDefaultPacerOptions(): PacerProviderOptions;
 ```
 
-Defined in: [provider/PacerProvider.tsx:67](https://github.com/TanStack/pacer/blob/main/packages/preact-pacer/src/provider/PacerProvider.tsx#L67)
+Defined in: [provider/PacerProvider.tsx:67](https://github.com/klink-ing/pacer/blob/main/packages/preact-pacer/src/provider/PacerProvider.tsx#L67)
 
 ## Returns
 

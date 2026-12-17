@@ -13,7 +13,7 @@ function useAsyncQueuedState<TValue, TSelected>(
 ): [() => TValue[], VueAsyncQueuer<TValue, TSelected>];
 ```
 
-Defined in: [async-queuer/useAsyncQueuedState.ts:34](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/async-queuer/useAsyncQueuedState.ts#L34)
+Defined in: [async-queuer/useAsyncQueuedState.ts:34](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/async-queuer/useAsyncQueuedState.ts#L34)
 
 Exposes pending queue items together with the queue that processes them.
 

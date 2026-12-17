@@ -14,7 +14,7 @@ function createThrottledValue<TValue, TSelected>(
 ): [CellValue<TValue>, AlpineThrottler<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [throttler/createThrottledValue.ts:37](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/throttler/createThrottledValue.ts#L37)
+Defined in: [throttler/createThrottledValue.ts:37](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/throttler/createThrottledValue.ts#L37)
 
 Derives a throttled value from its current source.
 

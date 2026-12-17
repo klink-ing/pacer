@@ -13,7 +13,7 @@ function createDebouncer<TFn, TSelected>(
 ): SvelteDebouncer<TFn, TSelected>;
 ```
 
-Defined in: [packages/svelte-pacer/src/debouncer/createDebouncer.ts:82](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/debouncer/createDebouncer.ts#L82)
+Defined in: [packages/svelte-pacer/src/debouncer/createDebouncer.ts:82](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/debouncer/createDebouncer.ts#L82)
 
 Creates and retains the Debouncer for its Svelte owner.
 

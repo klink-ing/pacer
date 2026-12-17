@@ -13,7 +13,7 @@ function createQueuedValue<TValue, TSelected>(
 ): [CellValue<TValue>, SvelteQueuer<TValue, TSelected>];
 ```
 
-Defined in: [packages/svelte-pacer/src/queuer/createQueuedValue.ts:36](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/queuer/createQueuedValue.ts#L36)
+Defined in: [packages/svelte-pacer/src/queuer/createQueuedValue.ts:36](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/queuer/createQueuedValue.ts#L36)
 
 Derives a queued value from its current source.
 

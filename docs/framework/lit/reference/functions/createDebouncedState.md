@@ -14,7 +14,7 @@ function createDebouncedState<TValue, TSelected>(
 ): [CellValue<TValue>, SetValue<TValue>, LitDebouncer<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [debouncer/createDebouncedState.ts:39](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/debouncer/createDebouncedState.ts#L39)
+Defined in: [debouncer/createDebouncedState.ts:39](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/debouncer/createDebouncedState.ts#L39)
 
 Creates debounced state with a scheduled setter.
 

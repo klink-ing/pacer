@@ -13,7 +13,7 @@ function useAsyncThrottler<TFn, TSelected>(
 ): VueAsyncThrottler<TFn, TSelected>;
 ```
 
-Defined in: [async-throttler/useAsyncThrottler.ts:94](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/async-throttler/useAsyncThrottler.ts#L94)
+Defined in: [async-throttler/useAsyncThrottler.ts:94](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/async-throttler/useAsyncThrottler.ts#L94)
 
 Creates and retains the AsyncThrottler for its Vue owner.
 

@@ -14,7 +14,7 @@ function createThrottledState<TValue, TSelected>(
 ): [CellValue<TValue>, SetValue<TValue>, AlpineThrottler<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [throttler/createThrottledState.ts:39](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/throttler/createThrottledState.ts#L39)
+Defined in: [throttler/createThrottledState.ts:39](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/throttler/createThrottledState.ts#L39)
 
 Creates throttled state with a scheduled setter.
 

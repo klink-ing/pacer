@@ -13,7 +13,7 @@ function useThrottler<TFn, TSelected>(
 ): VueThrottler<TFn, TSelected>;
 ```
 
-Defined in: [throttler/useThrottler.ts:84](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/throttler/useThrottler.ts#L84)
+Defined in: [throttler/useThrottler.ts:84](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/throttler/useThrottler.ts#L84)
 
 Creates and retains the Throttler for its Vue owner.
 

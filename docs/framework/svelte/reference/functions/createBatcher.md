@@ -13,7 +13,7 @@ function createBatcher<TValue, TSelected>(
 ): SvelteBatcher<TValue, TSelected>;
 ```
 
-Defined in: [packages/svelte-pacer/src/batcher/createBatcher.ts:81](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/batcher/createBatcher.ts#L81)
+Defined in: [packages/svelte-pacer/src/batcher/createBatcher.ts:81](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/batcher/createBatcher.ts#L81)
 
 Creates and retains the Batcher for its Svelte owner.
 

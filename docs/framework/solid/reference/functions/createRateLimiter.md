@@ -13,7 +13,7 @@ function createRateLimiter<TFn, TSelected>(
 ): SolidRateLimiter<TFn, TSelected>;
 ```
 
-Defined in: [rate-limiter/createRateLimiter.ts:193](https://github.com/TanStack/pacer/blob/main/packages/solid-pacer/src/rate-limiter/createRateLimiter.ts#L193)
+Defined in: [rate-limiter/createRateLimiter.ts:193](https://github.com/klink-ing/pacer/blob/main/packages/solid-pacer/src/rate-limiter/createRateLimiter.ts#L193)
 
 A low-level Solid hook that creates a `RateLimiter` instance to enforce rate limits on function execution.
 

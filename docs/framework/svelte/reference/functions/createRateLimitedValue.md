@@ -13,7 +13,7 @@ function createRateLimitedValue<TValue, TSelected>(
 ): [CellValue<TValue>, SvelteRateLimiter<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [packages/svelte-pacer/src/rate-limiter/createRateLimitedValue.ts:39](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/rate-limiter/createRateLimitedValue.ts#L39)
+Defined in: [packages/svelte-pacer/src/rate-limiter/createRateLimitedValue.ts:39](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/rate-limiter/createRateLimitedValue.ts#L39)
 
 Derives a rate-limited value from its current source.
 

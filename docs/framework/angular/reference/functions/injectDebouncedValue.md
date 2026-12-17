@@ -11,7 +11,7 @@ title: injectDebouncedValue
 function injectDebouncedValue<TValue>(signalToDebounce, options): AngularDebouncerValue<TValue>;
 ```
 
-Defined in: [packages/angular-pacer/src/debouncer/injectDebouncedValue.ts:50](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/debouncer/injectDebouncedValue.ts#L50)
+Defined in: [packages/angular-pacer/src/debouncer/injectDebouncedValue.ts:50](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/debouncer/injectDebouncedValue.ts#L50)
 
 Creates an Angular debounced view of a source signal.
 
@@ -67,7 +67,7 @@ function injectDebouncedValue<TValue, TSelected>(
 ): AngularDebouncerValue<TValue, TSelected>;
 ```
 
-Defined in: [packages/angular-pacer/src/debouncer/injectDebouncedValue.ts:58](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/debouncer/injectDebouncedValue.ts#L58)
+Defined in: [packages/angular-pacer/src/debouncer/injectDebouncedValue.ts:58](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/debouncer/injectDebouncedValue.ts#L58)
 
 Creates the value signal with selected state on its attached utility ref.
 

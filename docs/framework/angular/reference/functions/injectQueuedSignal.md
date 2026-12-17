@@ -11,7 +11,7 @@ title: injectQueuedSignal
 function injectQueuedSignal<TValue>(initialValue, options?): AngularQueuerSignal<TValue>;
 ```
 
-Defined in: [packages/angular-pacer/src/queuer/injectQueuedSignal.ts:48](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuedSignal.ts#L48)
+Defined in: [packages/angular-pacer/src/queuer/injectQueuedSignal.ts:48](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuedSignal.ts#L48)
 
 Creates an Angular queued editable signal.
 
@@ -65,7 +65,7 @@ function injectQueuedSignal<TValue, TSelected>(
 ): AngularQueuerSignal<TValue, TSelected>;
 ```
 
-Defined in: [packages/angular-pacer/src/queuer/injectQueuedSignal.ts:56](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuedSignal.ts#L56)
+Defined in: [packages/angular-pacer/src/queuer/injectQueuedSignal.ts:56](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuedSignal.ts#L56)
 
 Creates the queued value signal with selected state on its attached queuer.
 

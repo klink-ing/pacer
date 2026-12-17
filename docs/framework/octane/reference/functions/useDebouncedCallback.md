@@ -9,7 +9,7 @@ title: useDebouncedCallback
 function useDebouncedCallback<TFn>(fn, options): (...args) => void;
 ```
 
-Defined in: [debouncer/useDebouncedCallback.ts:34](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/debouncer/useDebouncedCallback.ts#L34)
+Defined in: [debouncer/useDebouncedCallback.ts:34](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/debouncer/useDebouncedCallback.ts#L34)
 
 Returns a stable debounced callback owned by the Octane lifecycle.
 

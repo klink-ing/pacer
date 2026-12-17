@@ -13,7 +13,7 @@ function useAsyncQueuer<TValue, TSelected>(
 ): VueAsyncQueuer<TValue, TSelected>;
 ```
 
-Defined in: [async-queuer/useAsyncQueuer.ts:101](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/async-queuer/useAsyncQueuer.ts#L101)
+Defined in: [async-queuer/useAsyncQueuer.ts:101](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/async-queuer/useAsyncQueuer.ts#L101)
 
 Creates and retains the AsyncQueuer for its Vue owner.
 

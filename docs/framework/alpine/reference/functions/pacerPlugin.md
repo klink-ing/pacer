@@ -9,7 +9,7 @@ title: pacerPlugin
 function pacerPlugin(alpine): void;
 ```
 
-Defined in: [pacerPlugin.ts:6](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/pacerPlugin.ts#L6)
+Defined in: [pacerPlugin.ts:6](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/pacerPlugin.ts#L6)
 
 Installs $pacer, whose registrations and subscriptions belong to its element.
 

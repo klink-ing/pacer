@@ -13,7 +13,7 @@ function useRateLimiter<TFn, TSelected>(
 ): VueRateLimiter<TFn, TSelected>;
 ```
 
-Defined in: [rate-limiter/useRateLimiter.ts:83](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/rate-limiter/useRateLimiter.ts#L83)
+Defined in: [rate-limiter/useRateLimiter.ts:83](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/rate-limiter/useRateLimiter.ts#L83)
 
 Creates and retains the RateLimiter for its Vue owner.
 

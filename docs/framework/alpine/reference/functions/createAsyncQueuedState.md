@@ -14,7 +14,7 @@ function createAsyncQueuedState<TValue, TSelected>(
 ): [() => TValue[], AlpineAsyncQueuer<TValue, TSelected>];
 ```
 
-Defined in: [async-queuer/createAsyncQueuedState.ts:38](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/async-queuer/createAsyncQueuedState.ts#L38)
+Defined in: [async-queuer/createAsyncQueuedState.ts:38](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/async-queuer/createAsyncQueuedState.ts#L38)
 
 Exposes pending queue items together with the queue that processes them.
 

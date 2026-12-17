@@ -9,7 +9,7 @@ title: createPacerScope
 function createPacerScope(defaultOptions?): object;
 ```
 
-Defined in: [provider/createPacerScope.ts:26](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/provider/createPacerScope.ts#L26)
+Defined in: [provider/createPacerScope.ts:26](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/provider/createPacerScope.ts#L26)
 
 Creates typed Pacer factories sharing an Alpine lifecycle and reactive defaults.
 

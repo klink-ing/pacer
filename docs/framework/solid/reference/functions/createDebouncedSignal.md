@@ -13,7 +13,7 @@ function createDebouncedSignal<TValue, TSelected>(
 ): [Accessor<TValue>, Setter<TValue>, SolidDebouncer<Setter<TValue>, TSelected>];
 ```
 
-Defined in: [debouncer/createDebouncedSignal.ts:79](https://github.com/TanStack/pacer/blob/main/packages/solid-pacer/src/debouncer/createDebouncedSignal.ts#L79)
+Defined in: [debouncer/createDebouncedSignal.ts:79](https://github.com/klink-ing/pacer/blob/main/packages/solid-pacer/src/debouncer/createDebouncedSignal.ts#L79)
 
 A Solid hook that creates a debounced state value, combining Solid's createSignal with debouncing functionality.
 This hook provides both the current debounced value and methods to update it.

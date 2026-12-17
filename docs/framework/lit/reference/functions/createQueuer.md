@@ -14,7 +14,7 @@ function createQueuer<TValue, TSelected>(
 ): LitQueuer<TValue, TSelected>;
 ```
 
-Defined in: [queuer/createQueuer.ts:89](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/queuer/createQueuer.ts#L89)
+Defined in: [queuer/createQueuer.ts:89](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/queuer/createQueuer.ts#L89)
 
 Creates and retains the Queuer for its Lit owner.
 

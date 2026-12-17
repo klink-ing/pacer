@@ -13,7 +13,7 @@ function useDebouncer<TFn, TSelected>(
 ): ReactDebouncer<TFn, TSelected>;
 ```
 
-Defined in: [debouncer/useDebouncer.ts:163](https://github.com/TanStack/pacer/blob/main/packages/react-pacer/src/debouncer/useDebouncer.ts#L163)
+Defined in: [debouncer/useDebouncer.ts:163](https://github.com/klink-ing/pacer/blob/main/packages/react-pacer/src/debouncer/useDebouncer.ts#L163)
 
 A React hook that creates and manages a Debouncer instance.
 

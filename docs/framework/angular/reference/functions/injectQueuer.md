@@ -11,7 +11,7 @@ title: injectQueuer
 function injectQueuer<TValue>(fn, options?): AngularQueuer<TValue>;
 ```
 
-Defined in: [packages/angular-pacer/src/queuer/injectQueuer.ts:102](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuer.ts#L102)
+Defined in: [packages/angular-pacer/src/queuer/injectQueuer.ts:102](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuer.ts#L102)
 
 Creates and manages an Angular Queuer in the current injection context.
 
@@ -79,7 +79,7 @@ function injectQueuer<TValue, TSelected>(
 ): AngularQueuer<TValue, TSelected>;
 ```
 
-Defined in: [packages/angular-pacer/src/queuer/injectQueuer.ts:113](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuer.ts#L113)
+Defined in: [packages/angular-pacer/src/queuer/injectQueuer.ts:113](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuer.ts#L113)
 
 Creates an Angular Queuer with a reactive selector result.
 

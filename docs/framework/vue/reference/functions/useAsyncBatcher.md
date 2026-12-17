@@ -13,7 +13,7 @@ function useAsyncBatcher<TValue, TSelected>(
 ): VueAsyncBatcher<TValue, TSelected>;
 ```
 
-Defined in: [async-batcher/useAsyncBatcher.ts:96](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/async-batcher/useAsyncBatcher.ts#L96)
+Defined in: [async-batcher/useAsyncBatcher.ts:96](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/async-batcher/useAsyncBatcher.ts#L96)
 
 Creates and retains the AsyncBatcher for its Vue owner.
 

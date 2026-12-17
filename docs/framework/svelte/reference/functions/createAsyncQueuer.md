@@ -13,7 +13,7 @@ function createAsyncQueuer<TValue, TSelected>(
 ): SvelteAsyncQueuer<TValue, TSelected>;
 ```
 
-Defined in: [packages/svelte-pacer/src/async-queuer/createAsyncQueuer.ts:100](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/async-queuer/createAsyncQueuer.ts#L100)
+Defined in: [packages/svelte-pacer/src/async-queuer/createAsyncQueuer.ts:100](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/async-queuer/createAsyncQueuer.ts#L100)
 
 Creates and retains the AsyncQueuer for its Svelte owner.
 

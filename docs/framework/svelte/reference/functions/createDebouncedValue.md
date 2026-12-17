@@ -13,7 +13,7 @@ function createDebouncedValue<TValue, TSelected>(
 ): [CellValue<TValue>, SvelteDebouncer<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [packages/svelte-pacer/src/debouncer/createDebouncedValue.ts:36](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/debouncer/createDebouncedValue.ts#L36)
+Defined in: [packages/svelte-pacer/src/debouncer/createDebouncedValue.ts:36](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/debouncer/createDebouncedValue.ts#L36)
 
 Derives a debounced value from its current source.
 

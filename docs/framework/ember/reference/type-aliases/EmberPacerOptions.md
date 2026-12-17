@@ -9,7 +9,7 @@ title: EmberPacerOptions
 type EmberPacerOptions<TOptions> = TOptions | (() => TOptions);
 ```
 
-Defined in: [packages/ember-pacer/src/types/index.ts:4](https://github.com/TanStack/pacer/blob/main/packages/ember-pacer/src/types/index.ts#L4)
+Defined in: [packages/ember-pacer/src/types/index.ts:4](https://github.com/klink-ing/pacer/blob/main/packages/ember-pacer/src/types/index.ts#L4)
 
 A value or reactive factory used for scoped defaults.
 

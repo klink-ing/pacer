@@ -13,7 +13,7 @@ function createAsyncThrottler<TFn, TSelected>(
 ): SvelteAsyncThrottler<TFn, TSelected>;
 ```
 
-Defined in: [packages/svelte-pacer/src/async-throttler/createAsyncThrottler.ts:93](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/async-throttler/createAsyncThrottler.ts#L93)
+Defined in: [packages/svelte-pacer/src/async-throttler/createAsyncThrottler.ts:93](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/async-throttler/createAsyncThrottler.ts#L93)
 
 Creates and retains the AsyncThrottler for its Svelte owner.
 

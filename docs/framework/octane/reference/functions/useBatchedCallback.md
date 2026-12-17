@@ -9,7 +9,7 @@ title: useBatchedCallback
 function useBatchedCallback<TValue>(fn, options): (item) => void;
 ```
 
-Defined in: [batcher/useBatchedCallback.ts:33](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/batcher/useBatchedCallback.ts#L33)
+Defined in: [batcher/useBatchedCallback.ts:33](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/batcher/useBatchedCallback.ts#L33)
 
 Returns a stable batched callback owned by the Octane lifecycle.
 

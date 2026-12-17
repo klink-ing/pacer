@@ -13,7 +13,7 @@ function createQueuedSignal<TValue, TSelected>(
 ): [() => TValue[], (item, position?, runOnItemsChange?) => boolean, SolidQueuer<TValue, TSelected>];
 ```
 
-Defined in: [queuer/createQueuedSignal.ts:120](https://github.com/TanStack/pacer/blob/main/packages/solid-pacer/src/queuer/createQueuedSignal.ts#L120)
+Defined in: [queuer/createQueuedSignal.ts:120](https://github.com/klink-ing/pacer/blob/main/packages/solid-pacer/src/queuer/createQueuedSignal.ts#L120)
 
 A Solid primitive that creates a queuer with managed state, combining Solid's signals with queuing functionality.
 This primitive provides both the current queue state and queue control methods.

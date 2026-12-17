@@ -14,7 +14,7 @@ function createDebouncedValue<TValue, TSelected>(
 ): [CellValue<TValue>, LitDebouncer<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [debouncer/createDebouncedValue.ts:37](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/debouncer/createDebouncedValue.ts#L37)
+Defined in: [debouncer/createDebouncedValue.ts:37](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/debouncer/createDebouncedValue.ts#L37)
 
 Derives a debounced value from its current source.
 

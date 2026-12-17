@@ -11,7 +11,7 @@ title: injectRateLimitedValue
 function injectRateLimitedValue<TValue>(source, options): AngularRateLimiterValue<TValue>;
 ```
 
-Defined in: [packages/angular-pacer/src/rate-limiter/injectRateLimitedValue.ts:50](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/rate-limiter/injectRateLimitedValue.ts#L50)
+Defined in: [packages/angular-pacer/src/rate-limiter/injectRateLimitedValue.ts:50](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/rate-limiter/injectRateLimitedValue.ts#L50)
 
 Creates an Angular ratelimited view of a source signal.
 
@@ -67,7 +67,7 @@ function injectRateLimitedValue<TValue, TSelected>(
 ): AngularRateLimiterValue<TValue, TSelected>;
 ```
 
-Defined in: [packages/angular-pacer/src/rate-limiter/injectRateLimitedValue.ts:58](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/rate-limiter/injectRateLimitedValue.ts#L58)
+Defined in: [packages/angular-pacer/src/rate-limiter/injectRateLimitedValue.ts:58](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/rate-limiter/injectRateLimitedValue.ts#L58)
 
 Creates the value signal with selected state on its attached utility ref.
 

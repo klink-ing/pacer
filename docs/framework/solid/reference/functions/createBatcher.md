@@ -13,7 +13,7 @@ function createBatcher<TValue, TSelected>(
 ): SolidBatcher<TValue, TSelected>;
 ```
 
-Defined in: [batcher/createBatcher.ts:159](https://github.com/TanStack/pacer/blob/main/packages/solid-pacer/src/batcher/createBatcher.ts#L159)
+Defined in: [batcher/createBatcher.ts:159](https://github.com/klink-ing/pacer/blob/main/packages/solid-pacer/src/batcher/createBatcher.ts#L159)
 
 Creates a Solid-compatible Batcher instance for managing batches of items, exposing Solid signals for all stateful properties.
 

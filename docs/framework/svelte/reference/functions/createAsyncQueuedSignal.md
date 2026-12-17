@@ -13,7 +13,7 @@ function createAsyncQueuedSignal<TValue, TSelected>(
 ): [() => TValue[], SvelteAsyncQueuer<TValue, TSelected>];
 ```
 
-Defined in: [packages/svelte-pacer/src/async-queuer/createAsyncQueuedSignal.ts:37](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/async-queuer/createAsyncQueuedSignal.ts#L37)
+Defined in: [packages/svelte-pacer/src/async-queuer/createAsyncQueuedSignal.ts:37](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/async-queuer/createAsyncQueuedSignal.ts#L37)
 
 Exposes pending queue items together with the queue that processes them.
 

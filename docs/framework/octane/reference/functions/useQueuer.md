@@ -13,7 +13,7 @@ function useQueuer<TValue, TSelected>(
 ): OctaneQueuer<TValue, TSelected>;
 ```
 
-Defined in: [queuer/useQueuer.ts:88](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/queuer/useQueuer.ts#L88)
+Defined in: [queuer/useQueuer.ts:88](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/queuer/useQueuer.ts#L88)
 
 Creates and retains the Queuer for its Octane owner.
 

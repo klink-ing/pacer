@@ -13,7 +13,7 @@ function useQueuer<TValue, TSelected>(
 ): ReactQueuer<TValue, TSelected>;
 ```
 
-Defined in: [queuer/useQueuer.ts:194](https://github.com/TanStack/pacer/blob/main/packages/react-pacer/src/queuer/useQueuer.ts#L194)
+Defined in: [queuer/useQueuer.ts:194](https://github.com/klink-ing/pacer/blob/main/packages/react-pacer/src/queuer/useQueuer.ts#L194)
 
 A React hook that creates and manages a Queuer instance.
 

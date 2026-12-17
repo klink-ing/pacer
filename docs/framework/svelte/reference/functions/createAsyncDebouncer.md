@@ -13,7 +13,7 @@ function createAsyncDebouncer<TFn, TSelected>(
 ): SvelteAsyncDebouncer<TFn, TSelected>;
 ```
 
-Defined in: [packages/svelte-pacer/src/async-debouncer/createAsyncDebouncer.ts:92](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/async-debouncer/createAsyncDebouncer.ts#L92)
+Defined in: [packages/svelte-pacer/src/async-debouncer/createAsyncDebouncer.ts:92](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/async-debouncer/createAsyncDebouncer.ts#L92)
 
 Creates and retains the AsyncDebouncer for its Svelte owner.
 

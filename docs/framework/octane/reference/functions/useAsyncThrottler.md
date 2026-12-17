@@ -13,7 +13,7 @@ function useAsyncThrottler<TFn, TSelected>(
 ): OctaneAsyncThrottler<TFn, TSelected>;
 ```
 
-Defined in: [async-throttler/useAsyncThrottler.ts:96](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/async-throttler/useAsyncThrottler.ts#L96)
+Defined in: [async-throttler/useAsyncThrottler.ts:96](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/async-throttler/useAsyncThrottler.ts#L96)
 
 Creates and retains the AsyncThrottler for its Octane owner.
 

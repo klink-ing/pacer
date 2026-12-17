@@ -9,7 +9,7 @@ title: useAsyncBatchedCallback
 function useAsyncBatchedCallback<TValue>(fn, options): (item) => Promise<any>;
 ```
 
-Defined in: [async-batcher/useAsyncBatchedCallback.ts:36](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/async-batcher/useAsyncBatchedCallback.ts#L36)
+Defined in: [async-batcher/useAsyncBatchedCallback.ts:36](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/async-batcher/useAsyncBatchedCallback.ts#L36)
 
 Returns a stable batched callback owned by the Octane lifecycle.
 

@@ -13,7 +13,7 @@ function useAsyncRateLimiter<TFn, TSelected>(
 ): OctaneAsyncRateLimiter<TFn, TSelected>;
 ```
 
-Defined in: [async-rate-limiter/useAsyncRateLimiter.ts:95](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/async-rate-limiter/useAsyncRateLimiter.ts#L95)
+Defined in: [async-rate-limiter/useAsyncRateLimiter.ts:95](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/async-rate-limiter/useAsyncRateLimiter.ts#L95)
 
 Creates and retains the AsyncRateLimiter for its Octane owner.
 

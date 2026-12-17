@@ -13,7 +13,7 @@ function useQueuedState<TValue, TSelected>(
 ): [TValue[], (item, position?, runOnItemsChange?) => boolean, OctaneQueuer<TValue, TSelected>];
 ```
 
-Defined in: [queuer/useQueuedState.ts:35](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/queuer/useQueuedState.ts#L35)
+Defined in: [queuer/useQueuedState.ts:35](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/queuer/useQueuedState.ts#L35)
 
 Exposes pending queue items together with the queue that processes them.
 

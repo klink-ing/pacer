@@ -13,7 +13,7 @@ function useBatcher<TValue, TSelected>(
 ): ReactBatcher<TValue, TSelected>;
 ```
 
-Defined in: [batcher/useBatcher.ts:181](https://github.com/TanStack/pacer/blob/main/packages/react-pacer/src/batcher/useBatcher.ts#L181)
+Defined in: [batcher/useBatcher.ts:181](https://github.com/klink-ing/pacer/blob/main/packages/react-pacer/src/batcher/useBatcher.ts#L181)
 
 A React hook that creates and manages a Batcher instance.
 

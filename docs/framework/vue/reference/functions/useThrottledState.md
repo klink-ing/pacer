@@ -13,7 +13,7 @@ function useThrottledState<TValue, TSelected>(
 ): [Readonly<ShallowRef<TValue>>, SetValue<TValue>, VueThrottler<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [throttler/useThrottledState.ts:38](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/throttler/useThrottledState.ts#L38)
+Defined in: [throttler/useThrottledState.ts:38](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/throttler/useThrottledState.ts#L38)
 
 Creates throttled state with a scheduled setter.
 

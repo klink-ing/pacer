@@ -13,7 +13,7 @@ function createAsyncRateLimiter<TFn, TSelected>(
 ): SvelteAsyncRateLimiter<TFn, TSelected>;
 ```
 
-Defined in: [packages/svelte-pacer/src/async-rate-limiter/createAsyncRateLimiter.ts:92](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/async-rate-limiter/createAsyncRateLimiter.ts#L92)
+Defined in: [packages/svelte-pacer/src/async-rate-limiter/createAsyncRateLimiter.ts:92](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/async-rate-limiter/createAsyncRateLimiter.ts#L92)
 
 Creates and retains the AsyncRateLimiter for its Svelte owner.
 

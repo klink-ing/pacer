@@ -14,7 +14,7 @@ function createAsyncQueuer<TValue, TSelected>(
 ): LitAsyncQueuer<TValue, TSelected>;
 ```
 
-Defined in: [async-queuer/createAsyncQueuer.ts:104](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/async-queuer/createAsyncQueuer.ts#L104)
+Defined in: [async-queuer/createAsyncQueuer.ts:104](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/async-queuer/createAsyncQueuer.ts#L104)
 
 Creates and retains the AsyncQueuer for its Lit owner.
 

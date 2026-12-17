@@ -13,7 +13,7 @@ function useAsyncDebouncer<TFn, TSelected>(
 ): OctaneAsyncDebouncer<TFn, TSelected>;
 ```
 
-Defined in: [async-debouncer/useAsyncDebouncer.ts:95](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/async-debouncer/useAsyncDebouncer.ts#L95)
+Defined in: [async-debouncer/useAsyncDebouncer.ts:95](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/async-debouncer/useAsyncDebouncer.ts#L95)
 
 Creates and retains the AsyncDebouncer for its Octane owner.
 

@@ -13,7 +13,7 @@ function useRateLimitedState<TValue, TSelected>(
 ): [TValue, SetValue<TValue>, OctaneRateLimiter<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [rate-limiter/useRateLimitedState.ts:42](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/rate-limiter/useRateLimitedState.ts#L42)
+Defined in: [rate-limiter/useRateLimitedState.ts:42](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/rate-limiter/useRateLimitedState.ts#L42)
 
 Creates rate-limited state with a scheduled setter.
 

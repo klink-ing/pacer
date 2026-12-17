@@ -11,7 +11,7 @@ title: injectAsyncDebouncer
 function injectAsyncDebouncer<TFn>(fn, options): AngularAsyncDebouncer<TFn>;
 ```
 
-Defined in: [packages/angular-pacer/src/async-debouncer/injectAsyncDebouncer.ts:103](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/async-debouncer/injectAsyncDebouncer.ts#L103)
+Defined in: [packages/angular-pacer/src/async-debouncer/injectAsyncDebouncer.ts:103](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/async-debouncer/injectAsyncDebouncer.ts#L103)
 
 Creates and manages an Angular AsyncDebouncer in the current injection context.
 
@@ -79,7 +79,7 @@ function injectAsyncDebouncer<TFn, TSelected>(
 ): AngularAsyncDebouncer<TFn, TSelected>;
 ```
 
-Defined in: [packages/angular-pacer/src/async-debouncer/injectAsyncDebouncer.ts:114](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/async-debouncer/injectAsyncDebouncer.ts#L114)
+Defined in: [packages/angular-pacer/src/async-debouncer/injectAsyncDebouncer.ts:114](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/async-debouncer/injectAsyncDebouncer.ts#L114)
 
 Creates an Angular AsyncDebouncer with a reactive selector result.
 

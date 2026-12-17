@@ -11,7 +11,7 @@ title: injectAsyncQueuer
 function injectAsyncQueuer<TValue>(fn, options?): AngularAsyncQueuer<TValue>;
 ```
 
-Defined in: [packages/angular-pacer/src/async-queuer/injectAsyncQueuer.ts:108](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/async-queuer/injectAsyncQueuer.ts#L108)
+Defined in: [packages/angular-pacer/src/async-queuer/injectAsyncQueuer.ts:108](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/async-queuer/injectAsyncQueuer.ts#L108)
 
 Creates and manages an Angular AsyncQueuer in the current injection context.
 
@@ -79,7 +79,7 @@ function injectAsyncQueuer<TValue, TSelected>(
 ): AngularAsyncQueuer<TValue, TSelected>;
 ```
 
-Defined in: [packages/angular-pacer/src/async-queuer/injectAsyncQueuer.ts:119](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/async-queuer/injectAsyncQueuer.ts#L119)
+Defined in: [packages/angular-pacer/src/async-queuer/injectAsyncQueuer.ts:119](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/async-queuer/injectAsyncQueuer.ts#L119)
 
 Creates an Angular AsyncQueuer with a reactive selector result.
 

@@ -9,7 +9,7 @@ title: useRateLimitedCallback
 function useRateLimitedCallback<TFn>(fn, options): (...args) => boolean;
 ```
 
-Defined in: [rate-limiter/useRateLimitedCallback.ts:37](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/rate-limiter/useRateLimitedCallback.ts#L37)
+Defined in: [rate-limiter/useRateLimitedCallback.ts:37](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/rate-limiter/useRateLimitedCallback.ts#L37)
 
 Returns a stable rate-limited callback owned by the Octane lifecycle.
 

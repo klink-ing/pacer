@@ -9,7 +9,7 @@ title: useThrottledCallback
 function useThrottledCallback<TFn>(fn, options): (...args) => void;
 ```
 
-Defined in: [throttler/useThrottledCallback.ts:34](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/throttler/useThrottledCallback.ts#L34)
+Defined in: [throttler/useThrottledCallback.ts:34](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/throttler/useThrottledCallback.ts#L34)
 
 Returns a stable throttled callback owned by the Octane lifecycle.
 

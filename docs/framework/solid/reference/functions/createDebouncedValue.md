@@ -13,7 +13,7 @@ function createDebouncedValue<TValue, TSelected>(
 ): [Accessor<TValue>, SolidDebouncer<Setter<TValue>, TSelected>];
 ```
 
-Defined in: [debouncer/createDebouncedValue.ts:70](https://github.com/TanStack/pacer/blob/main/packages/solid-pacer/src/debouncer/createDebouncedValue.ts#L70)
+Defined in: [debouncer/createDebouncedValue.ts:70](https://github.com/klink-ing/pacer/blob/main/packages/solid-pacer/src/debouncer/createDebouncedValue.ts#L70)
 
 A Solid hook that creates a debounced value that updates only after a specified delay.
 Unlike createDebouncedSignal, this hook automatically tracks changes to the input value

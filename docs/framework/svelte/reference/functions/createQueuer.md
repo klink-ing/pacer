@@ -13,7 +13,7 @@ function createQueuer<TValue, TSelected>(
 ): SvelteQueuer<TValue, TSelected>;
 ```
 
-Defined in: [packages/svelte-pacer/src/queuer/createQueuer.ts:85](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/queuer/createQueuer.ts#L85)
+Defined in: [packages/svelte-pacer/src/queuer/createQueuer.ts:85](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/queuer/createQueuer.ts#L85)
 
 Creates and retains the Queuer for its Svelte owner.
 

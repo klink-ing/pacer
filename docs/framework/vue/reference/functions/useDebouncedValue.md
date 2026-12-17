@@ -13,7 +13,7 @@ function useDebouncedValue<TValue, TSelected>(
 ): [Readonly<ShallowRef<TValue>>, VueDebouncer<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [debouncer/useDebouncedValue.ts:37](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/debouncer/useDebouncedValue.ts#L37)
+Defined in: [debouncer/useDebouncedValue.ts:37](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/debouncer/useDebouncedValue.ts#L37)
 
 Derives a debounced value from its current source.
 

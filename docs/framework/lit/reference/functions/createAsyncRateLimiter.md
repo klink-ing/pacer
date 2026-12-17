@@ -14,7 +14,7 @@ function createAsyncRateLimiter<TFn, TSelected>(
 ): LitAsyncRateLimiter<TFn, TSelected>;
 ```
 
-Defined in: [async-rate-limiter/createAsyncRateLimiter.ts:96](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/async-rate-limiter/createAsyncRateLimiter.ts#L96)
+Defined in: [async-rate-limiter/createAsyncRateLimiter.ts:96](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/async-rate-limiter/createAsyncRateLimiter.ts#L96)
 
 Creates and retains the AsyncRateLimiter for its Lit owner.
 

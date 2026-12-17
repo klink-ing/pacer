@@ -14,7 +14,7 @@ function createAsyncDebouncer<TFn, TSelected>(
 ): AlpineAsyncDebouncer<TFn, TSelected>;
 ```
 
-Defined in: [async-debouncer/createAsyncDebouncer.ts:94](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/async-debouncer/createAsyncDebouncer.ts#L94)
+Defined in: [async-debouncer/createAsyncDebouncer.ts:94](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/async-debouncer/createAsyncDebouncer.ts#L94)
 
 Creates and retains the AsyncDebouncer for its Alpine owner.
 

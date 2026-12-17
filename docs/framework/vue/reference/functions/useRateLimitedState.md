@@ -13,7 +13,7 @@ function useRateLimitedState<TValue, TSelected>(
 ): [Readonly<ShallowRef<TValue>>, SetValue<TValue>, VueRateLimiter<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [rate-limiter/useRateLimitedState.ts:38](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/rate-limiter/useRateLimitedState.ts#L38)
+Defined in: [rate-limiter/useRateLimitedState.ts:38](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/rate-limiter/useRateLimitedState.ts#L38)
 
 Creates rate-limited state with a scheduled setter.
 

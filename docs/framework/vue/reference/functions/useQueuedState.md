@@ -13,7 +13,7 @@ function useQueuedState<TValue, TSelected>(
 ): [() => TValue[], (item, position?, runOnItemsChange?) => boolean, VueQueuer<TValue, TSelected>];
 ```
 
-Defined in: [queuer/useQueuedState.ts:34](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/queuer/useQueuedState.ts#L34)
+Defined in: [queuer/useQueuedState.ts:34](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/queuer/useQueuedState.ts#L34)
 
 Exposes pending queue items together with the queue that processes them.
 

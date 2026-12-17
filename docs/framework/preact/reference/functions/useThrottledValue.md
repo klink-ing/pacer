@@ -13,7 +13,7 @@ function useThrottledValue<TValue, TSelected>(
 ): [TValue, PreactThrottler<Dispatch<StateUpdater<TValue>>, TSelected>];
 ```
 
-Defined in: [throttler/useThrottledValue.ts:83](https://github.com/TanStack/pacer/blob/main/packages/preact-pacer/src/throttler/useThrottledValue.ts#L83)
+Defined in: [throttler/useThrottledValue.ts:83](https://github.com/klink-ing/pacer/blob/main/packages/preact-pacer/src/throttler/useThrottledValue.ts#L83)
 
 A high-level Preact hook that creates a throttled version of a value that updates at most once within a specified time window.
 This hook uses Preact's useState internally to manage the throttled state.

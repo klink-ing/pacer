@@ -13,7 +13,7 @@ function useAsyncQueuedState<TValue, TSelected>(
 ): [TValue[], ReactAsyncQueuer<TValue, TSelected>];
 ```
 
-Defined in: [async-queuer/useAsyncQueuedState.ts:151](https://github.com/TanStack/pacer/blob/main/packages/react-pacer/src/async-queuer/useAsyncQueuedState.ts#L151)
+Defined in: [async-queuer/useAsyncQueuedState.ts:151](https://github.com/klink-ing/pacer/blob/main/packages/react-pacer/src/async-queuer/useAsyncQueuedState.ts#L151)
 
 A higher-level React hook that creates an `AsyncQueuer` instance with built-in state management.
 

@@ -14,7 +14,7 @@ function createQueuedState<TValue, TSelected>(
 ): [() => TValue[], (item, position?, runOnItemsChange?) => boolean, LitQueuer<TValue, TSelected>];
 ```
 
-Defined in: [queuer/createQueuedState.ts:35](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/queuer/createQueuedState.ts#L35)
+Defined in: [queuer/createQueuedState.ts:35](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/queuer/createQueuedState.ts#L35)
 
 Exposes pending queue items together with the queue that processes them.
 

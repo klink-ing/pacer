@@ -9,7 +9,7 @@ title: useAsyncThrottledCallback
 function useAsyncThrottledCallback<TFn>(fn, options): (...args) => Promise<Awaited<ReturnType<TFn>> | undefined>;
 ```
 
-Defined in: [async-throttler/useAsyncThrottledCallback.ts:37](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/async-throttler/useAsyncThrottledCallback.ts#L37)
+Defined in: [async-throttler/useAsyncThrottledCallback.ts:37](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/async-throttler/useAsyncThrottledCallback.ts#L37)
 
 Returns a stable throttled callback owned by the Octane lifecycle.
 

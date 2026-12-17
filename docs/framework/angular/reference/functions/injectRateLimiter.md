@@ -11,7 +11,7 @@ title: injectRateLimiter
 function injectRateLimiter<TFn>(fn, options): AngularRateLimiter<TFn>;
 ```
 
-Defined in: [packages/angular-pacer/src/rate-limiter/injectRateLimiter.ts:100](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/rate-limiter/injectRateLimiter.ts#L100)
+Defined in: [packages/angular-pacer/src/rate-limiter/injectRateLimiter.ts:100](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/rate-limiter/injectRateLimiter.ts#L100)
 
 Creates and manages an Angular RateLimiter in the current injection context.
 
@@ -79,7 +79,7 @@ function injectRateLimiter<TFn, TSelected>(
 ): AngularRateLimiter<TFn, TSelected>;
 ```
 
-Defined in: [packages/angular-pacer/src/rate-limiter/injectRateLimiter.ts:111](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/rate-limiter/injectRateLimiter.ts#L111)
+Defined in: [packages/angular-pacer/src/rate-limiter/injectRateLimiter.ts:111](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/rate-limiter/injectRateLimiter.ts#L111)
 
 Creates an Angular RateLimiter with a reactive selector result.
 

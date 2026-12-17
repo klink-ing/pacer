@@ -12,7 +12,7 @@ function PacerProvider(__namedParameters): ElementDescriptor<{
 }>;
 ```
 
-Defined in: [provider/PacerProvider.ts:32](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/provider/PacerProvider.ts#L32)
+Defined in: [provider/PacerProvider.ts:32](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/provider/PacerProvider.ts#L32)
 
 Sets defaults for utilities created by descendant components.
 

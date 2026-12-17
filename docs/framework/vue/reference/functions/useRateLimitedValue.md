@@ -13,7 +13,7 @@ function useRateLimitedValue<TValue, TSelected>(
 ): [Readonly<ShallowRef<TValue>>, VueRateLimiter<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [rate-limiter/useRateLimitedValue.ts:37](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/rate-limiter/useRateLimitedValue.ts#L37)
+Defined in: [rate-limiter/useRateLimitedValue.ts:37](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/rate-limiter/useRateLimitedValue.ts#L37)
 
 Derives a rate-limited value from its current source.
 

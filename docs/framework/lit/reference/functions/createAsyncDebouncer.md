@@ -14,7 +14,7 @@ function createAsyncDebouncer<TFn, TSelected>(
 ): LitAsyncDebouncer<TFn, TSelected>;
 ```
 
-Defined in: [async-debouncer/createAsyncDebouncer.ts:96](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/async-debouncer/createAsyncDebouncer.ts#L96)
+Defined in: [async-debouncer/createAsyncDebouncer.ts:96](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/async-debouncer/createAsyncDebouncer.ts#L96)
 
 Creates and retains the AsyncDebouncer for its Lit owner.
 

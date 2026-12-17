@@ -13,7 +13,7 @@ function useDebouncer<TFn, TSelected>(
 ): VueDebouncer<TFn, TSelected>;
 ```
 
-Defined in: [debouncer/useDebouncer.ts:83](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/debouncer/useDebouncer.ts#L83)
+Defined in: [debouncer/useDebouncer.ts:83](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/debouncer/useDebouncer.ts#L83)
 
 Creates and retains the Debouncer for its Vue owner.
 

@@ -13,7 +13,7 @@ function createThrottledValue<TValue, TSelected>(
 ): [CellValue<TValue>, SvelteThrottler<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [packages/svelte-pacer/src/throttler/createThrottledValue.ts:36](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/throttler/createThrottledValue.ts#L36)
+Defined in: [packages/svelte-pacer/src/throttler/createThrottledValue.ts:36](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/throttler/createThrottledValue.ts#L36)
 
 Derives a throttled value from its current source.
 

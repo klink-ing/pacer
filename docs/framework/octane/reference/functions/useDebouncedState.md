@@ -13,7 +13,7 @@ function useDebouncedState<TValue, TSelected>(
 ): [TValue, SetValue<TValue>, OctaneDebouncer<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [debouncer/useDebouncedState.ts:39](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/debouncer/useDebouncedState.ts#L39)
+Defined in: [debouncer/useDebouncedState.ts:39](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/debouncer/useDebouncedState.ts#L39)
 
 Creates debounced state with a scheduled setter.
 

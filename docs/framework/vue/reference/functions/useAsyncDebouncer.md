@@ -13,7 +13,7 @@ function useAsyncDebouncer<TFn, TSelected>(
 ): VueAsyncDebouncer<TFn, TSelected>;
 ```
 
-Defined in: [async-debouncer/useAsyncDebouncer.ts:93](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/async-debouncer/useAsyncDebouncer.ts#L93)
+Defined in: [async-debouncer/useAsyncDebouncer.ts:93](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/async-debouncer/useAsyncDebouncer.ts#L93)
 
 Creates and retains the AsyncDebouncer for its Vue owner.
 

@@ -11,7 +11,7 @@ title: injectBatcher
 function injectBatcher<TValue>(fn, options?): AngularBatcher<TValue>;
 ```
 
-Defined in: [packages/angular-pacer/src/batcher/injectBatcher.ts:97](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/batcher/injectBatcher.ts#L97)
+Defined in: [packages/angular-pacer/src/batcher/injectBatcher.ts:97](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/batcher/injectBatcher.ts#L97)
 
 Creates and manages an Angular Batcher in the current injection context.
 
@@ -79,7 +79,7 @@ function injectBatcher<TValue, TSelected>(
 ): AngularBatcher<TValue, TSelected>;
 ```
 
-Defined in: [packages/angular-pacer/src/batcher/injectBatcher.ts:108](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/batcher/injectBatcher.ts#L108)
+Defined in: [packages/angular-pacer/src/batcher/injectBatcher.ts:108](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/batcher/injectBatcher.ts#L108)
 
 Creates an Angular Batcher with a reactive selector result.
 

@@ -13,7 +13,7 @@ function useAsyncBatcher<TValue, TSelected>(
 ): OctaneAsyncBatcher<TValue, TSelected>;
 ```
 
-Defined in: [async-batcher/useAsyncBatcher.ts:98](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/async-batcher/useAsyncBatcher.ts#L98)
+Defined in: [async-batcher/useAsyncBatcher.ts:98](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/async-batcher/useAsyncBatcher.ts#L98)
 
 Creates and retains the AsyncBatcher for its Octane owner.
 

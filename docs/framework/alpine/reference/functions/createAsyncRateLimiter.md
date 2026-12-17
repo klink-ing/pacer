@@ -14,7 +14,7 @@ function createAsyncRateLimiter<TFn, TSelected>(
 ): AlpineAsyncRateLimiter<TFn, TSelected>;
 ```
 
-Defined in: [async-rate-limiter/createAsyncRateLimiter.ts:94](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/async-rate-limiter/createAsyncRateLimiter.ts#L94)
+Defined in: [async-rate-limiter/createAsyncRateLimiter.ts:94](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/async-rate-limiter/createAsyncRateLimiter.ts#L94)
 
 Creates and retains the AsyncRateLimiter for its Alpine owner.
 

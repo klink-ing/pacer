@@ -13,7 +13,7 @@ function useThrottler<TFn, TSelected>(
 ): PreactThrottler<TFn, TSelected>;
 ```
 
-Defined in: [throttler/useThrottler.ts:168](https://github.com/TanStack/pacer/blob/main/packages/preact-pacer/src/throttler/useThrottler.ts#L168)
+Defined in: [throttler/useThrottler.ts:168](https://github.com/klink-ing/pacer/blob/main/packages/preact-pacer/src/throttler/useThrottler.ts#L168)
 
 A low-level Preact hook that creates a `Throttler` instance that limits how often the provided function can execute.
 

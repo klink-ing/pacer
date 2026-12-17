@@ -14,7 +14,7 @@ function createQueuedValue<TValue, TSelected>(
 ): [CellValue<TValue>, LitQueuer<TValue, TSelected>];
 ```
 
-Defined in: [queuer/createQueuedValue.ts:37](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/queuer/createQueuedValue.ts#L37)
+Defined in: [queuer/createQueuedValue.ts:37](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/queuer/createQueuedValue.ts#L37)
 
 Derives a queued value from its current source.
 

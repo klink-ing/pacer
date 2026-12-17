@@ -14,7 +14,7 @@ function createDebouncer<TFn, TSelected>(
 ): AlpineDebouncer<TFn, TSelected>;
 ```
 
-Defined in: [debouncer/createDebouncer.ts:84](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/debouncer/createDebouncer.ts#L84)
+Defined in: [debouncer/createDebouncer.ts:84](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/debouncer/createDebouncer.ts#L84)
 
 Creates and retains the Debouncer for its Alpine owner.
 

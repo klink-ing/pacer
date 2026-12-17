@@ -13,7 +13,7 @@ function useThrottler<TFn, TSelected>(
 ): OctaneThrottler<TFn, TSelected>;
 ```
 
-Defined in: [throttler/useThrottler.ts:86](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/throttler/useThrottler.ts#L86)
+Defined in: [throttler/useThrottler.ts:86](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/throttler/useThrottler.ts#L86)
 
 Creates and retains the Throttler for its Octane owner.
 

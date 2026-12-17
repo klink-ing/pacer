@@ -13,7 +13,7 @@ function createQueuedSignal<TValue, TSelected>(
 ): [() => TValue[], (item, position?, runOnItemsChange?) => boolean, SvelteQueuer<TValue, TSelected>];
 ```
 
-Defined in: [packages/svelte-pacer/src/queuer/createQueuedSignal.ts:34](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/queuer/createQueuedSignal.ts#L34)
+Defined in: [packages/svelte-pacer/src/queuer/createQueuedSignal.ts:34](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/queuer/createQueuedSignal.ts#L34)
 
 Exposes pending queue items together with the queue that processes them.
 

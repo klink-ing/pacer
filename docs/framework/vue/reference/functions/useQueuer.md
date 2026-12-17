@@ -13,7 +13,7 @@ function useQueuer<TValue, TSelected>(
 ): VueQueuer<TValue, TSelected>;
 ```
 
-Defined in: [queuer/useQueuer.ts:86](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/queuer/useQueuer.ts#L86)
+Defined in: [queuer/useQueuer.ts:86](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/queuer/useQueuer.ts#L86)
 
 Creates and retains the Queuer for its Vue owner.
 

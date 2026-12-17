@@ -14,7 +14,7 @@ function createThrottler<TFn, TSelected>(
 ): AlpineThrottler<TFn, TSelected>;
 ```
 
-Defined in: [throttler/createThrottler.ts:85](https://github.com/TanStack/pacer/blob/main/packages/alpine-pacer/src/throttler/createThrottler.ts#L85)
+Defined in: [throttler/createThrottler.ts:85](https://github.com/klink-ing/pacer/blob/main/packages/alpine-pacer/src/throttler/createThrottler.ts#L85)
 
 Creates and retains the Throttler for its Alpine owner.
 

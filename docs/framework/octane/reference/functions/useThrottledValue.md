@@ -13,7 +13,7 @@ function useThrottledValue<TValue, TSelected>(
 ): [TValue, OctaneThrottler<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [throttler/useThrottledValue.ts:37](https://github.com/TanStack/pacer/blob/main/packages/octane-pacer/src/throttler/useThrottledValue.ts#L37)
+Defined in: [throttler/useThrottledValue.ts:37](https://github.com/klink-ing/pacer/blob/main/packages/octane-pacer/src/throttler/useThrottledValue.ts#L37)
 
 Derives a throttled value from its current source.
 

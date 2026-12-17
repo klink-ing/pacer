@@ -9,7 +9,7 @@ title: useDefaultPacerOptions
 function useDefaultPacerOptions(): () => PacerProviderOptions;
 ```
 
-Defined in: [provider/PacerProvider.ts:58](https://github.com/TanStack/pacer/blob/main/packages/vue-pacer/src/provider/PacerProvider.ts#L58)
+Defined in: [provider/PacerProvider.ts:58](https://github.com/klink-ing/pacer/blob/main/packages/vue-pacer/src/provider/PacerProvider.ts#L58)
 
 Reads the nearest provider. Also supports standalone effect scopes with no defaults.
 

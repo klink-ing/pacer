@@ -13,7 +13,7 @@ function createRateLimitedSignal<TValue, TSelected>(
 ): [CellValue<TValue>, SetValue<TValue>, SvelteRateLimiter<SetValue<TValue>, TSelected>];
 ```
 
-Defined in: [packages/svelte-pacer/src/rate-limiter/createRateLimitedSignal.ts:41](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/rate-limiter/createRateLimitedSignal.ts#L41)
+Defined in: [packages/svelte-pacer/src/rate-limiter/createRateLimitedSignal.ts:41](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/rate-limiter/createRateLimitedSignal.ts#L41)
 
 Creates rate-limited state with a scheduled setter.
 

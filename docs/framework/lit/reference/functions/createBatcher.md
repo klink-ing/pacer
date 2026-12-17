@@ -14,7 +14,7 @@ function createBatcher<TValue, TSelected>(
 ): LitBatcher<TValue, TSelected>;
 ```
 
-Defined in: [batcher/createBatcher.ts:83](https://github.com/TanStack/pacer/blob/main/packages/lit-pacer/src/batcher/createBatcher.ts#L83)
+Defined in: [batcher/createBatcher.ts:83](https://github.com/klink-ing/pacer/blob/main/packages/lit-pacer/src/batcher/createBatcher.ts#L83)
 
 Creates and retains the Batcher for its Lit owner.
 

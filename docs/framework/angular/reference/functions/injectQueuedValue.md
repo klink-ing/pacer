@@ -11,7 +11,7 @@ title: injectQueuedValue
 function injectQueuedValue<TValue>(source, options?): AngularQueuerValue<TValue>;
 ```
 
-Defined in: [packages/angular-pacer/src/queuer/injectQueuedValue.ts:43](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuedValue.ts#L43)
+Defined in: [packages/angular-pacer/src/queuer/injectQueuedValue.ts:43](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuedValue.ts#L43)
 
 Creates an Angular queued view of a source accessor.
 
@@ -65,7 +65,7 @@ function injectQueuedValue<TValue, TSelected>(
 ): AngularQueuerValue<TValue, TSelected>;
 ```
 
-Defined in: [packages/angular-pacer/src/queuer/injectQueuedValue.ts:51](https://github.com/TanStack/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuedValue.ts#L51)
+Defined in: [packages/angular-pacer/src/queuer/injectQueuedValue.ts:51](https://github.com/klink-ing/pacer/blob/main/packages/angular-pacer/src/queuer/injectQueuedValue.ts#L51)
 
 Creates the queued value signal with selected state on its attached queuer.
 

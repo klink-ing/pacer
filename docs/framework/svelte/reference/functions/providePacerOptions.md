@@ -9,7 +9,7 @@ title: providePacerOptions
 function providePacerOptions(options): void;
 ```
 
-Defined in: [packages/svelte-pacer/src/provider/PacerProvider.ts:29](https://github.com/TanStack/pacer/blob/main/packages/svelte-pacer/src/provider/PacerProvider.ts#L29)
+Defined in: [packages/svelte-pacer/src/provider/PacerProvider.ts:29](https://github.com/klink-ing/pacer/blob/main/packages/svelte-pacer/src/provider/PacerProvider.ts#L29)
 
 Provides defaults during component initialization. Local options take precedence.
 
